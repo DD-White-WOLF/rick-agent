@@ -52,6 +52,14 @@ The evaluation measures tool-selection accuracy.
 - Conversation memory is session-based.
 - Designed for local, single-user operation.
 
+## Application Demo
+
+### Calculator
+![Calculator](demo-1.png)
+
+### Task Management
+![Task Management](demo-2.png)
+
 ## Author
 
 Durniber Debnath
