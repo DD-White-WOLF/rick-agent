@@ -55,10 +55,10 @@ The evaluation measures tool-selection accuracy.
 ## Application Demo
 
 ### Calculator
-![Calculator](demo-1.png)
+![Calculator](demo-1.png.png)
 
 ### Task Management
-![Task Management](demo-2.png)
+![Task Management](demo-2.png.png)
 
 ## Author
 
